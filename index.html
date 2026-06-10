@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Ahorcado - Gestión de Calidad del Software</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div id="inicio" class="pantalla">
+            <div class="portada">
+                <img src="imagenes/image.png" alt="Logo UNI" class="logo-uni">
+                <h1>Universidad Nacional de Ingeniería</h1>
+                <h2>Ingeniería de Software</h2>
+                <div class="datos">
+                    <p><strong>Estudiante:</strong> Uriel Alejandro Palacios Gómez</p>
+                    <p><strong>Carnet:</strong> 2023-0296I</p>
+                    <p><strong>Docente:</strong> Ing. Jorge Prado</p>
+                    <p><strong>Unidad:</strong> Gestión de la Calidad del Software</p>
+                </div>
+
+                <div class="separador"></div>
+                <h2 class="titulo-juego">
+                    🎮 Quiz Ahorcado Académico
+                </h2>
+                <p class="descripcion">
+                    Pon a prueba tus conocimientos sobre Gestión de la Calidad del Software.
+                    Cada respuesta incorrecta agregará una parte al ahorcado.
+                    ¿Podrás completar todas las preguntas antes de perder?
+                </p>
+                <button onclick="iniciarJuego()">
+                    Iniciar Juego
+                </button>
+            </div>
+        </div>
+        <div id="juego" class="pantalla oculto">
+            <div class="header">
+
+                <div class="progreso-container">
+                    <div id="barraProgreso"></div>
+                </div>
+
+                <div class="info">
+                    <span id="contadorPregunta"></span>
+                    <span id="puntaje">Puntos: 0</span>
+                </div>
+
+            </div>
+
+            <div class="contenido">
+
+                <div class="ahorcado">
+
+                    <pre id="dibujo">
+ +---+
+ |   |
+     |
+     |
+     |
+     |
+=========
+</pre>
+
+                </div>
+
+                <div class="quiz">
+                    <h2 id="pregunta"></h2>
+                    <div id="opciones"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="final" class="pantalla oculto">
+            <h1>🏁 Juego Finalizado</h1>
+            <h2 id="resultado"></h2>
+            <h3 id="mensajeFinal"></h3>
+            <button onclick="reiniciarJuego()">
+                Jugar de Nuevo
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
